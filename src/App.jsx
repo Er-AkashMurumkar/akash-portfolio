@@ -620,7 +620,6 @@ export default function App() {
         <Faq />
         <Contact />
       </main>
-      <a className="wa-float" href={profile.whatsapp} target="_blank" rel="noopener" aria-label="Chat with Akash on WhatsApp"><WhatsAppIcon size={26} /><span>Chat on WhatsApp</span></a>
       <footer className="footer wrap">
         <span>© {new Date().getFullYear()} Akash Murumkar · Senior .NET Developer & Solution Architect · Pune, India</span>
         <a href="#home">Back to top ↑</a>

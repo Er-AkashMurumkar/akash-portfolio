@@ -429,19 +429,9 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .form-error a, .enquiry.sent a { color: var(--lime); text-decoration: underline; }
 .enquiry.sent { justify-items: start; }
 .enquiry.sent p { color: var(--soft); }
-.wa-float {
-  position: fixed; right: 22px; bottom: 22px; z-index: 40; display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 20px 0 16px;
-  border-radius: 999px; background: #25d366; color: #06210f; font-weight: 700; font-size: 15px;
-  box-shadow: 0 14px 36px -10px rgba(37, 211, 102, 0.6); transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
-  animation: wa-in 0.8s var(--ease) 1.6s both;
-}
-.wa-float:hover { transform: translateY(-3px); box-shadow: 0 18px 44px -10px rgba(37, 211, 102, 0.8); }
-@keyframes wa-in { from { opacity: 0; transform: translateY(30px) scale(0.8); } }
 @media (max-width: 640px) {
   .field-row { grid-template-columns: 1fr; }
   .enquiry, .hire-band { padding: 22px; }
-  .wa-float { width: 56px; padding: 0; justify-content: center; right: 16px; bottom: 16px; }
-  .wa-float span { display: none; }
 }
 
 /* Hero badge position on smaller screens */
@@ -459,15 +449,6 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .hero-visual { width: min(400px, 100%, 62svh); align-self: center; }
 }
 @media (max-height: 760px) { .scroll-cue { display: none; } }
-
-/* ============ WhatsApp button: round icon with hover label ============ */
-.wa-float { width: 56px; padding: 0; justify-content: center; }
-.wa-float span {
-  position: absolute; right: calc(100% + 12px); top: 50%; translate: 6px -50%; white-space: nowrap; pointer-events: none;
-  padding: 7px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; color: var(--text);
-  background: var(--surface-solid); border: 1px solid var(--line-2); opacity: 0; transition: opacity 0.25s, translate 0.25s var(--ease);
-}
-.wa-float:hover span, .wa-float:focus-visible span { opacity: 1; translate: 0 -50%; }
 
 /* ============ Contact: compact, balanced layout ============ */
 .contact { padding: 96px 0; }
