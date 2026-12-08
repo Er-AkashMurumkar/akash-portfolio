@@ -1,45 +1,42 @@
-# Akash Murumkar — Personal Portfolio
+# Akash Murumkar — Portfolio
 
-A dark, responsive React + Vite portfolio for job opportunities and freelance enquiries.
+React 19 + Vite 8 portfolio for job search and freelance work. Hosted on Netlify.
 
-## Included
-- Responsive homepage, about, skills, professional experience, project case studies, freelance services and contact sections.
-- Resume PDF served from `public/akash-murumkar-resume.pdf`.
-- Company projects are explicitly labeled as professional contributions.
-- Independent projects are kept separate and marked as planned; no employer project is claimed as personal work.
+## Edit content
+All text (experience, projects, skills, publications, services, FAQ) lives in `src/data.js`.
+SEO tags and structured data live in `index.html`.
 
 ## Run locally
-Requires Node.js 18+.
-
 ```bash
 npm install
-npm run dev
+npm run dev        # development
+npm run build      # production build (prerendered HTML + sitemap + robots.txt)
+npm run preview    # preview the production build
 ```
 
-Create a production build:
+## How SEO works
+- `npm run build` prerenders the full page to static HTML, so Google sees all content without running JavaScript.
+- `scripts/prerender.mjs` fills in the site address from Netlify's `URL` variable and writes `sitemap.xml` and `robots.txt`.
+  If you add a custom domain, Netlify sets `URL` to it automatically. Use `SITE_URL` to override it.
+- `index.html` has a title, description, canonical link, Open Graph/Twitter cards (`public/og-image.jpg`) and JSON-LD
+  (`ProfilePage`, `Person`, `ProfessionalService`, `ScholarlyArticle`, `FAQPage`).
 
-```bash
-npm run build
-npm run preview
-```
+## After deploying: get indexed on Google
+1. Open [Google Search Console](https://search.google.com/search-console), add your Netlify URL and verify it.
+2. Submit `https://<your-site>/sitemap.xml` under **Sitemaps**.
+3. Use **URL Inspection → Request indexing** for the homepage.
+4. Put the portfolio URL in your LinkedIn **Contact info → Website** and **Featured** section, your GitHub profile and your resume.
+   Links from these profiles help Google connect the name "Akash Murumkar" to this site.
+5. Optional: a custom domain (for example `akashmurumkar.dev`) usually ranks and looks better than `*.netlify.app`.
 
-## Free deployment on Vercel
-1. Create a GitHub repository and push this project.
-2. Sign in to Vercel and import the repository.
-3. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`.
-4. Deploy. Vercel provides a free `*.vercel.app` URL subject to its current plan limits and terms.
+## Deploy
+`netlify.toml` sets the build command (`npm run build`), publish folder (`dist`), Node 22, caching and security headers.
+Push to the GitHub repo connected to Netlify and it deploys automatically.
 
-## Domain
-The requested `akash.dev` domain is not purchased or connected by this project. Check availability and registration price with a domain registrar. After registration, add it in Vercel → Project → Settings → Domains and follow the DNS records shown there. Domain registration is normally paid even when hosting is free.
-
-## Before publishing — please review
-- Confirm the LinkedIn URL in `src/main.jsx` is correct.
-- Confirm the phone number and email are intended for public display.
-- The resume PDF is included as a public download. Replace it if you want a more recent/public version.
-- Confirm the employment dates and all project descriptions. This site follows the uploaded resume timeline; it does not claim you currently work at a former employer.
-- Publish company project details only to the extent permitted by your former employers and any confidentiality obligations.
-- Add independent projects only after you personally build them and can share their source/demo.
-- The “4+ years” and “50K+ users” statements are taken from the uploaded resume; keep them only if you can substantiate them in interviews.
-
-## Contact form
-The current contact section uses email and phone links (no third-party form backend). This avoids collecting enquiry data through an unconfigured service.
+## Project enquiry form
+1. **Main path — Netlify Forms.** The form (`project-enquiry`, optional file up to 8 MB) is saved by Netlify.
+   See submissions in **Netlify → your site → Forms → project-enquiry**. To also get them by email:
+   **Forms → Form notifications → Add notification → Email notification**. (If the form isn't listed, enable form
+   detection and redeploy.) This only works on the deployed site, not on localhost.
+2. **Backup — ready-made email.** If Netlify can't be reached, the visitor sees the email already written to you,
+   with **Send with Gmail**, **Outlook**, **Mail app** and **Copy email** buttons, and a reminder to attach their file.
