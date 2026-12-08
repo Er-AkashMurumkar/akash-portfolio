@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 
 // Netlify sets URL to the site's primary address (your custom domain if you add one).
-const siteUrl = (process.env.SITE_URL || process.env.URL || 'https://akash-murumkar.netlify.app').replace(/\/$/, '');
+const siteUrl = (process.env.SITE_URL || process.env.URL || 'https://erakash.netlify.app').replace(/\/$/, '');
 
 const { render } = await import(pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href);
 const appHtml = render();
