@@ -1,42 +1,154 @@
-# Akash Murumkar — Portfolio
+# 🌐 Akash Murumkar – Personal Portfolio
 
-React 19 + Vite 8 portfolio for job search and freelance work. Hosted on Netlify.
+### Software Developer | Solution Architect | Freelance Developer
 
-## Edit content
-All text (experience, projects, skills, publications, services, FAQ) lives in `src/data.js`.
-SEO tags and structured data live in `index.html`.
+A modern, responsive personal portfolio website showcasing my professional experience, technical expertise, software projects, freelance services, and published research.
 
-## Run locally
+🌐 **Live Website:** [https://erakash.netlify.app/](https://erakash.netlify.app/)
+
+---
+
+## 📌 Overview
+
+This portfolio is designed to present my professional journey, technical capabilities, and software development experience in one place.
+
+It highlights my work in backend engineering, full-stack development, cloud architecture, AI integrations, and scalable software solutions.
+
+The website also provides a platform for recruiters, businesses, and potential clients to explore my work and connect with me for professional opportunities.
+
+---
+
+## ✨ Features
+
+### 1. Professional Introduction
+- Personal introduction and professional headline.
+- Profile information and career overview.
+- Direct access to professional contact links.
+
+### 2. About Me
+- Professional background and experience.
+- Technical expertise and career highlights.
+- Development philosophy and approach.
+
+### 3. Technical Skills
+- Backend development and software architecture.
+- Frontend development.
+- Cloud infrastructure and DevOps.
+- Databases and caching.
+- AI and LLM integrations.
+
+### 4. Work Experience
+Showcases professional experience across:
+- The Gamification Company
+- Rockwell Automation
+- Devcons Software Solutions
+
+### 5. Projects & Products
+Highlights software products and applications I have contributed to, including:
+- TGC AI Content Studio
+- Skillmuni Content Studio
+- Skillmuni Platform
+- Other enterprise application projects
+
+### 6. Freelance Services
+Services presented on the portfolio include:
+- Web Application Development
+- AI & LLM Integration
+- Cloud & DevOps Solutions
+- Software Architecture & Modernization
+
+### 7. Publications
+Showcases published research and academic contributions.
+
+### 8. Contact Section
+Allows recruiters, businesses, and potential clients to get in touch regarding projects and opportunities.
+
+---
+
+## 🛠️ Technology Stack
+
+The portfolio repository is categorized under JavaScript.
+
+Core technologies and tools:
+
+- JavaScript
+- HTML5
+- CSS3
+- Netlify (Hosting & Deployment)
+- Git & GitHub (Version Control)
+
+---
+
+## 🚀 Live Demo
+
+Explore the deployed portfolio:
+
+**[https://erakash.netlify.app/](https://erakash.netlify.app/)**
+
+---
+
+## 💻 Run Locally
+
+Clone the repository:
+
 ```bash
-npm install
-npm run dev        # development
-npm run build      # production build (prerendered HTML + sitemap + robots.txt)
-npm run preview    # preview the production build
+git clone https://github.com/Er-AkashMurumkar/akash-portfolio.git
 ```
 
-## How SEO works
-- `npm run build` prerenders the full page to static HTML, so Google sees all content without running JavaScript.
-- `scripts/prerender.mjs` fills in the site address from Netlify's `URL` variable and writes `sitemap.xml` and `robots.txt`.
-  If you add a custom domain, Netlify sets `URL` to it automatically. Use `SITE_URL` to override it.
-- `index.html` has a title, description, canonical link, Open Graph/Twitter cards (`public/og-image.jpg`) and JSON-LD
-  (`ProfilePage`, `Person`, `ProfessionalService`, `ScholarlyArticle`, `FAQPage`).
+Navigate to the project directory:
 
-## After deploying: get indexed on Google
-1. Open [Google Search Console](https://search.google.com/search-console), add your Netlify URL and verify it.
-2. Submit `https://<your-site>/sitemap.xml` under **Sitemaps**.
-3. Use **URL Inspection → Request indexing** for the homepage.
-4. Put the portfolio URL in your LinkedIn **Contact info → Website** and **Featured** section, your GitHub profile and your resume.
-   Links from these profiles help Google connect the name "Akash Murumkar" to this site.
-5. Optional: a custom domain (for example `akashmurumkar.dev`) usually ranks and looks better than `*.netlify.app`.
+```bash
+cd akash-portfolio
+```
 
-## Deploy
-`netlify.toml` sets the build command (`npm run build`), publish folder (`dist`), Node 22, caching and security headers.
-Push to the GitHub repo connected to Netlify and it deploys automatically.
+Open the project in your preferred code editor.
 
-## Project enquiry form
-1. **Main path — Netlify Forms.** The form (`project-enquiry`, optional file up to 8 MB) is saved by Netlify.
-   See submissions in **Netlify → your site → Forms → project-enquiry**. To also get them by email:
-   **Forms → Form notifications → Add notification → Email notification**. (If the form isn't listed, enable form
-   detection and redeploy.) This only works on the deployed site, not on localhost.
-2. **Backup — ready-made email.** If Netlify can't be reached, the visitor sees the email already written to you,
-   with **Send with Gmail**, **Outlook**, **Mail app** and **Copy email** buttons, and a reminder to attach their file.
+For a static HTML/CSS/JavaScript setup, open `index.html` in your browser or use a local development server.
+
+*Note: If the repository uses a build tool, follow its project-specific setup instructions.*
+
+---
+
+## 🌍 Deployment
+
+The portfolio is hosted using Netlify.
+
+Deployment workflow:
+
+1. Maintain source code in GitHub.
+2. Connect the GitHub repository to Netlify.
+3. Configure the appropriate build and publishing settings.
+4. Deploy changes through the configured Git integration.
+
+Live deployment: [erakash.netlify.app](https://erakash.netlify.app/)
+
+---
+
+## 🎯 Purpose
+
+This project serves as my professional digital portfolio to:
+
+- Showcase software development experience.
+- Demonstrate technical capabilities.
+- Present projects and professional achievements.
+- Connect with recruiters and hiring managers.
+- Attract freelance clients and business collaborations.
+
+---
+
+## 👨‍💻 About the Developer
+
+**Akash Murumkar**
+
+Software Developer | Solution Architect | Freelance Developer
+
+📍 Pune, Maharashtra, India
+
+- 🌐 Portfolio: https://erakash.netlify.app/
+- 💼 LinkedIn: https://www.linkedin.com/in/akash-murumkar-aa521022a/
+- 🐙 GitHub: https://github.com/Er-AkashMurumkar
+- 📧 Email: er.akash.murumkar@gmail.com
+
+---
+
+⭐ If you find my portfolio interesting, feel free to explore, connect, and collaborate!
